@@ -1,0 +1,32 @@
+# Keil MDK build outputs
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.elf
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.iex
+*.sct
+*.build_log.htm
+*.__i
+*.bak
+*.uvguix.*
+RTE/
+DebugConfig/
+MDK-ARM/*/
+
+# Keil user options (contains local debugger/probe settings)
+*.uvoptx
+*.uvopt
+
+# misc
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log

@@ -15,6 +15,14 @@
 - **波形存储**：FatFs 跑在板载 SPI NOR Flash 上（NM25Q128/W25Q 系列），KEY1 保存当前帧到 `wave.bin`，KEY2 读回并冻结显示，再按一次恢复实时。
 - **掉电保存设置**：触发电平/边沿、DAC 波形/频率存在 SPI Flash 的配置扇区。
 
+## 效果展示
+
+| 时域页 | 频谱页 |
+|---|---|
+| ![时域波形](docs/screenshots/time_domain.jpg) | ![频谱](docs/screenshots/spectrum.jpg) |
+
+两块屏都是板载 DAC 输出的约 500 Hz 正弦波经 PA4→PA1 短接自环采到的结果：左图显示 100 kHz 采样率下的时域波形与 Vpp/RMS/频率/占空比读数，右图为同一信号的 1024 点 FFT（64 根对数轴频柱，主峰落在基频附近）。
+
 ## 硬件与接线
 
 | 项目 | 说明 |
